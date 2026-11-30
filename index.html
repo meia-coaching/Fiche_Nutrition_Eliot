@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fiche nutrition d’Eliot</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F5F8F4;--card:#fff;--ink:#14261E;--mute:#5A6B62;--line:#D6E0D8;--pine:#1F5E4B;--sun:#E8B431;--plant:#4E9A5B;--animal:#3E6FB0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A15;--card:#16241D;--ink:#E8F0EA;--mute:#9DB0A5;--line:#2A3D33;--pine:#6CC4A4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A15;--card:#16241D;--ink:#E8F0EA;--mute:#9DB0A5;--line:#2A3D33;--pine:#6CC4A4;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(2.2rem,8vw,3.4rem);font-weight:800;color:var(--pine)}
+h2{font-size:1.6rem;font-weight:700;margin:0 0 6px}
+.lead{color:var(--mute);margin:10px 0 0;max-width:56ch}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin-top:22px}
+p.s{color:var(--mute);margin:0 0 16px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:flex;flex-direction:column;gap:4px;font-size:.9rem;color:var(--mute)}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%}
+input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:1px}
+.wide{grid-column:1/-1}
+.res{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.res div{border-left:5px solid var(--sun);padding:4px 12px}
+.res b{display:block;font:800 1.9rem "Bricolage Grotesque",system-ui,sans-serif;color:var(--pine);line-height:1.1}
+.res span{font-size:.88rem;color:var(--mute)}
+.res .big{grid-column:1/-1;border-color:var(--pine)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-weight:700;font-size:.82rem;color:var(--mute)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.grp td{font-weight:700;background:var(--bg)}
+.bar{height:10px;border-radius:5px;min-width:3px}
+.a .bar{background:var(--animal)}.v .bar{background:var(--plant)}
+td input{width:70px;padding:5px 6px}
+.tot td{font-weight:700;border-top:2px solid var(--pine)}
+.plate{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.plate svg{width:min(300px,100%);height:auto;flex:0 0 auto}
+.plate ul{margin:0;padding:0;list-style:none;flex:1 1 240px;display:grid;gap:12px}
+.plate li{padding-left:14px;border-left:6px solid}
+.plate li b{display:block}
+.plate small{color:var(--mute)}
+ul.tips{margin:0;padding-left:20px}ul.tips li{margin:6px 0}
+.note{font-size:.85rem;color:var(--mute);margin-top:14px}
+.starch .bar{background:var(--sun)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two h3{font:700 1.1rem "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 8px}
+.two ul{margin:0;padding:0;list-style:none}
+.two li{padding:6px 0 6px 12px;border-left:5px solid var(--plant);margin-bottom:8px;font-size:.93rem}
+.two .fr li{border-color:var(--sun)}
+.two li b{display:block}
+.two li small{color:var(--mute)}
+/* Charte Meïa */
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{--bg:#D6CFFB;--card:#F5FED7;--ink:#2C2744;--mute:#4F4A68;--line:rgba(44,39,68,.22);--pine:#2C2744;--sun:#FF8909;--plant:#80F96C;--animal:#2C2744;color-scheme:light}
+body{font-family:Ubuntu,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,.two h3,.res b,.brand .name{font-family:Quantico,system-ui,sans-serif;font-weight:700}
+h1{color:var(--ink);margin-top:26px}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand .logo{width:68px;height:68px;border-radius:50%;background:var(--card);border:4px solid var(--ink);display:grid;place-items:center}
+.brand .logo img{height:36px;width:auto;display:block}
+.brand .name{font-size:1.6rem;background:var(--card);border:4px solid var(--ink);border-radius:16px;padding:2px 16px;line-height:1.3}
+.brand .tag{background:var(--plant);border:4px solid var(--ink);border-radius:999px;padding:3px 16px;font-weight:700;font-size:.92rem}
+.ribbon{background:var(--card);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink);margin:26px -40px 0;padding:5px 0;transform:rotate(-1.6deg);overflow:hidden;white-space:nowrap;font:700 .95rem Quantico,system-ui,sans-serif;letter-spacing:.05em}
+section{border:4px solid var(--ink);border-radius:28px;margin-top:48px;padding-top:26px}
+section h2{display:inline-block;background:var(--sun);border:4px solid var(--ink);border-radius:999px;padding:5px 20px;margin:-50px 0 12px -8px;font-size:1.2rem;line-height:1.25}
+section:nth-of-type(even) h2{background:var(--plant)}
+.lead{color:var(--ink)}
+input,select{background:#fff;border:2px solid var(--ink);border-radius:12px}
+.bar{height:14px;border:2px solid var(--ink);border-radius:8px}
+th{color:var(--ink)}
+.tot td{border-top:3px solid var(--ink)}
+.plate svg circle{fill:var(--card);stroke:var(--ink);stroke-width:5}
+.plate svg path{stroke:var(--ink);stroke-width:4;stroke-linejoin:round}
+.plate svg path[fill="#E8B431"]{fill:#FF8909}
+.plate svg path[fill="#3E6FB0"]{fill:#D6CFFB}
+.plate svg path[fill="#4E9A5B"]{fill:#80F96C}
+.plate svg text{fill:#2C2744;font-family:Quantico,system-ui,sans-serif}
+.plate li{border:3px solid var(--ink)!important;border-radius:16px;padding:8px 12px}
+.plate li[style*="E8B431"]{background:#FF8909}
+.plate li[style*="3E6FB0"]{background:#D6CFFB}
+.plate li[style*="4E9A5B"]{background:#80F96C}
+.plate li small{color:var(--ink)}
+.lg{display:inline-block;background:url(data:image/png;base64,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) center/contain no-repeat;aspect-ratio:2.811;vertical-align:middle}
+.ribbon .lg{height:24px;margin:0 14px}
+.brand .lg{height:44px}
+.two h3{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:2px 16px;background:var(--plant)}
+.two .fr h3{background:var(--sun)}
+.two li,.two .fr li{border:3px solid var(--ink);border-radius:14px;padding:6px 12px;background:var(--plant)}
+.two .fr li{background:var(--sun)}
+.two li small,.two .fr li small{color:var(--ink)}
+.brand{align-items:flex-end;gap:14px}
+.brand .lg{height:52px}
+.brand .tag{display:inline-flex;align-items:center;height:38px;padding:0 16px;line-height:1;margin-bottom:2px}
+.res b{white-space:nowrap}
+.meals{display:grid;gap:16px}
+.meal{border:3px solid var(--ink);border-radius:20px;padding:14px 16px;background:#fff}
+.meal h3{margin:0 0 8px;font:700 1.1rem Quantico,system-ui,sans-serif;display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:2px 14px;background:var(--sun)}
+.meal.g h3{background:var(--plant)}.meal.l h3{background:var(--bg)}
+.meal ul{margin:6px 0;padding-left:20px;font-size:.93rem}.meal p{margin:6px 0;font-size:.93rem}
+.nut{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.nut span{border:2px solid var(--ink);border-radius:999px;padding:2px 12px;font:700 .95rem Quantico,system-ui,sans-serif;background:var(--card)}
+.cost{font-size:.85rem;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<header class="brand"><span class="lg" role="img" aria-label="Meïa"></span><span class="tag">Coaching sportif</span></header>
+<div class="ribbon" aria-hidden="true">Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - </div>
+<h1>Bien manger pour progresser</h1>
+<p class="lead">Fiche d’Eliot : comprendre ce que tu manges, calculer tes besoins et construire ton assiette pour prendre du muscle et du poids.</p>
+
+<section>
+<h2>1. Tes besoins de la journée</h2>
+<p class="s">Remplis les cases, le calcul se fait tout seul (formule de Mifflin-St Jeor).</p>
+<div class="grid">
+<label>Sexe<select id="sex"><option value="m">Homme</option><option value="f">Femme</option></select></label>
+<label>Âge (ans)<input id="age" type="number" inputmode="numeric" value="25" min="14" max="90"></label>
+<label>Poids (kg)<input id="w" type="number" inputmode="decimal" value="70" min="30" max="200"></label>
+<label>Taille (cm)<input id="h" type="number" inputmode="numeric" value="175" min="120" max="230"></label>
+<label class="wide">Activité de la semaine<select id="act">
+<option value="1.2">Peu active : bureau, peu de sport</option>
+<option value="1.375">Légère : 1 à 3 séances par semaine</option>
+<option value="1.55" selected>Modérée : 3 à 5 séances par semaine</option>
+<option value="1.725">Intense : 6 à 7 séances par semaine</option></select></label>
+<label class="wide">Objectif<select id="goal">
+<option value="0">Garder mon poids</option>
+<option value="300" selected>Prendre du muscle en douceur (+300 kcal)</option>
+<option value="500">Prendre du poids plus vite (+500 kcal)</option></select></label>
+</div>
+<div class="res" aria-live="polite">
+<div><b id="bmr">–</b><span>Métabolisme de base (ce que ton corps brûle au repos)</span></div>
+<div><b id="tdee">–</b><span>Dépense totale avec ton activité</span></div>
+<div class="big"><b id="target">–</b><span>À viser chaque jour pour ton objectif</span></div>
+<div><b id="prot">–</b><span>Protéines (1,8 g par kg)</span></div>
+<div><b id="carb">–</b><span>Glucides (énergie)</span></div>
+<div><b id="fat">–</b><span>Lipides (bonnes graisses)</span></div>
+</div>
+<p class="note">Repère : 1 g de protéines ou de glucides = 4 kcal, 1 g de lipides = 9 kcal. Vise +0,25 à 0,5 kg par semaine. Si la balance ne bouge pas après 2 à 3 semaines, ajoute environ 150 à 200 kcal.</p>
+</section>
+
+<section>
+<h2>2. Indice nutritionnel des aliments</h2>
+<p class="s">L’indice = grammes de protéines pour 100 kcal. Plus il est haut, plus l’aliment est riche en protéines. Pour prendre du poids, on mélange des aliments à indice élevé et des aliments plus caloriques. Entre les grammes que tu as mangés dans la dernière colonne pour voir le total.</p>
+<div class="scroll"><table id="foods"></table></div>
+<p class="note">Valeurs moyennes pour 100 g (aliments cuits ou prêts à manger). Elles varient selon les marques. Beaucoup de protéines végétales sont moins complètes, mais le soja contient tous les acides aminés essentiels. Pour les autres, associe céréales et légumineuses (riz + lentilles, pâtes + pois chiches). La poudre et les protéines texturées sont données à l’état sec : 30 g de poudre apportent environ 25 g de protéines.</p>
+</section>
+
+<section>
+<h2>3. Féculents et céréales : l’énergie</h2>
+<p class="s">Ils fournissent les glucides qui alimentent tes séances et aident à prendre du poids. Regarde les calories et les glucides, mais aussi les fibres et l’index glycémique (IG) : plus l’IG est bas, plus l’énergie est durable.</p>
+<div class="scroll"><table class="starch">
+<tr><th>Aliment cuit (100 g)</th><th class="n">kcal</th><th class="n">Gluc. g</th><th class="n">Prot. g</th><th class="n">Fibres g</th><th class="n">IG</th><th style="width:20%"></th></tr>
+<tr><td>Flocons d’avoine (secs)</td><td class="n">370</td><td class="n">60</td><td class="n">13</td><td class="n">10</td><td class="n">~55</td><td><div class="bar" style="width:100%"></div></td></tr>
+<tr><td>Pain complet</td><td class="n">250</td><td class="n">43</td><td class="n">9</td><td class="n">7</td><td class="n">~65</td><td><div class="bar" style="width:72%"></div></td></tr>
+<tr><td>Baguette</td><td class="n">270</td><td class="n">56</td><td class="n">9</td><td class="n">3</td><td class="n">~70</td><td><div class="bar" style="width:93%"></div></td></tr>
+<tr><td>Pâtes blanches</td><td class="n">155</td><td class="n">31</td><td class="n">5,8</td><td class="n">1,8</td><td class="n">~50</td><td><div class="bar" style="width:52%"></div></td></tr>
+<tr><td>Pâtes complètes</td><td class="n">150</td><td class="n">28</td><td class="n">6</td><td class="n">3,5</td><td class="n">~45</td><td><div class="bar" style="width:47%"></div></td></tr>
+<tr><td>Semoule</td><td class="n">140</td><td class="n">28</td><td class="n">5</td><td class="n">2</td><td class="n">~65</td><td><div class="bar" style="width:47%"></div></td></tr>
+<tr><td>Riz blanc</td><td class="n">130</td><td class="n">28</td><td class="n">2,7</td><td class="n">0,4</td><td class="n">~65</td><td><div class="bar" style="width:47%"></div></td></tr>
+<tr><td>Riz complet</td><td class="n">125</td><td class="n">26</td><td class="n">2,7</td><td class="n">1,8</td><td class="n">~55</td><td><div class="bar" style="width:43%"></div></td></tr>
+<tr><td>Quinoa</td><td class="n">120</td><td class="n">21</td><td class="n">4,4</td><td class="n">2,8</td><td class="n">~53</td><td><div class="bar" style="width:35%"></div></td></tr>
+<tr><td>Patate douce</td><td class="n">90</td><td class="n">20</td><td class="n">1,6</td><td class="n">3</td><td class="n">~60</td><td><div class="bar" style="width:33%"></div></td></tr>
+<tr><td>Pommes de terre vapeur</td><td class="n">80</td><td class="n">17</td><td class="n">2</td><td class="n">1,8</td><td class="n">~65</td><td><div class="bar" style="width:28%"></div></td></tr>
+<tr><td>Boulgour</td><td class="n">85</td><td class="n">19</td><td class="n">3</td><td class="n">4,5</td><td class="n">~48</td><td><div class="bar" style="width:32%"></div></td></tr>
+</table></div>
+<p class="note">IG bas (55 ou moins) : énergie qui dure, à privilégier au quotidien. IG élevé (au-dessus de 65) : pratique juste avant ou après l’entraînement. Les flocons d’avoine sont donnés secs, les autres aliments cuits. L’IG change avec la cuisson et les accompagnements : ce sont des repères.</p>
+</section>
+
+<section>
+<h2>4. Fruits et légumes de saison</h2>
+<p class="s">Fin novembre et en décembre en France. Les produits de saison sont plus savoureux, souvent moins chers et plus riches en nutriments.</p>
+<div class="two">
+<div><h3>Légumes</h3><ul>
+<li><b>Courges (butternut, potimarron)</b><small>Glucides et vitamine A, parfaites en purée ou en soupe</small></li>
+<li><b>Chou-fleur, brocoli, chou kale</b><small>Vitamine C, fibres, un peu de protéines</small></li>
+<li><b>Épinards et mâche</b><small>Fer, magnésium, folates</small></li>
+<li><b>Carottes, betteraves, panais</b><small>Énergie douce et antioxydants</small></li>
+<li><b>Poireaux, céleri-rave, navets</b><small>Fibres, idéaux en veloutés</small></li>
+<li><b>Topinambours et endives</b><small>Bons pour la digestion</small></li>
+</ul></div>
+<div class="fr"><h3>Fruits</h3><ul>
+<li><b>Clémentines et oranges</b><small>Vitamine C pour l’immunité</small></li>
+<li><b>Kiwis</b><small>Vitamine C et fibres</small></li>
+<li><b>Pommes et poires</b><small>Collation facile, fibres</small></li>
+<li><b>Grenade et kaki</b><small>Antioxydants et sucres naturels</small></li>
+<li><b>Châtaignes</b><small>Féculent de saison, riche en glucides</small></li>
+<li><b>Coings</b><small>Cuits en compote ou en gelée</small></li>
+</ul></div>
+</div>
+<p class="note">Pour prendre du poids : transforme les légumes en veloutés avec un filet d’huile d’olive ou de la crème, ajoute des fruits secs et des oléagineux aux fruits frais, et complète les soupes avec des légumineuses ou du fromage.</p>
+</section>
+
+<section>
+<h2>5. Ton assiette type</h2>
+<p class="s">À chaque repas principal, pense à ces trois parts. C’est une adaptation de l’assiette de Harvard, pensée pour la santé générale (½ légumes et fruits, ¼ céréales complètes, ¼ protéines) : on augmente les féculents, car les besoins en glucides sont plus élevés quand on s’entraîne et qu’on veut prendre du poids. Le détail est en section 7.</p>
+<div class="plate">
+<svg viewBox="0 0 300 300" role="img" aria-label="Assiette : 40 % féculents, 30 % protéines, 30 % légumes">
+<circle cx="150" cy="150" r="144" fill="var(--card)" stroke="var(--line)" stroke-width="4"/>
+<path d="M150,150 L150,30 A120,120 0 0 1 220.5,247.1 Z" fill="#E8B431"/>
+<path d="M150,150 L220.5,247.1 A120,120 0 0 1 35.9,187.1 Z" fill="#3E6FB0"/>
+<path d="M150,150 L35.9,187.1 A120,120 0 0 1 150,30 Z" fill="#4E9A5B"/>
+<g font-family="system-ui,sans-serif" font-weight="700" text-anchor="middle" font-size="15">
+<text x="221" y="118" fill="#14261E">Féculents</text><text x="221" y="138" fill="#14261E" font-size="20">40 %</text>
+<text x="127" y="214" fill="#fff">Protéines</text><text x="127" y="234" fill="#fff" font-size="20">30 %</text>
+<text x="89" y="98" fill="#fff">Légumes</text><text x="89" y="118" fill="#fff" font-size="20">30 %</text>
+</g>
+</svg>
+<ul>
+<li style="border-color:#E8B431"><b>Féculents : 40 %</b><small>Riz, pâtes, pommes de terre, pain complet, flocons d’avoine, quinoa. L’énergie pour t’entraîner.</small></li>
+<li style="border-color:#3E6FB0"><b>Protéines : 30 %</b><small>Œufs, poulet, poisson, skyr, tofu, soja, lentilles, pois chiches. Vise 20 à 40 g de protéines par repas pour nourrir le muscle.</small></li>
+<li style="border-color:#4E9A5B"><b>Légumes : 30 %</b><small>Crus ou cuits, de toutes les couleurs : vitamines, minéraux et fibres.</small></li>
+</ul>
+</div>
+<p class="note">Ajoute une cuillère d’huile d’olive ou une poignée d’oléagineux, et un produit laitier ou un fruit en dessert.</p>
+</section>
+
+<section>
+<h2>6. Les bons réflexes</h2>
+<ul class="tips">
+<li>3 repas et 2 collations par jour : fruit + amandes, skyr + flocons d’avoine, sandwich au thon.</li>
+<li>Une source de protéines à chaque repas, avec 25 à 40 g de protéines par repas.</li>
+<li>Mélange protéines animales et végétales dans la semaine.</li>
+<li>Bois régulièrement et dors 7 à 9 heures : le muscle se construit pendant la récupération.</li>
+<li>Pèse-toi une fois par semaine, le matin, dans les mêmes conditions.</li>
+</ul>
+<p class="note">Cette fiche donne des repères généraux et ne remplace pas l’avis d’un médecin ou d’un diététicien, notamment en cas de problème de santé ou d’allergie.</p>
+</section>
+
+<section>
+<h2>7. D’où viennent ces chiffres ?</h2>
+<p class="s">Voici les sources de chaque repère, et ce qui relève d’une adaptation.</p>
+<ul class="tips">
+<li><b>Protéines : 1,4 à 2,0 g par kg et par jour.</b> C’est la position de l’International Society of Sports Nutrition (Jäger et al., 2017, <i>J Int Soc Sports Nutr</i>) pour construire du muscle. La fiche retient 1,8 g/kg. Par repas, la même source indique environ 0,25 g/kg, soit 20 à 40 g, répartis toutes les 3 à 4 heures.</li>
+<li><b>Glucides et lipides.</b> La position commune de l’Académie de nutrition et diététique, des Diététiciens du Canada et de l’American College of Sports Medicine (2009, mise à jour 2016) recommande 3 à 12 g de glucides par kg selon l’intensité de l’entraînement, soit 5 à 8 g/kg pour un entraînement modéré à soutenu, et 20 à 35 % de l’énergie en lipides. La fiche prend 25 % de lipides et met le reste en glucides.</li>
+<li><b>Dépense énergétique.</b> La formule de Mifflin-St Jeor (1990) multipliée par un coefficient d’activité est une méthode courante d’estimation. Le surplus de +300 à +500 kcal est un repère de pratique, pas le résultat d’une étude unique : il faut l’ajuster selon l’évolution du poids.</li>
+<li><b>Assiette.</b> Le modèle de référence est l’assiette de Harvard : ½ légumes et fruits, ¼ céréales complètes, ¼ protéines. Elle vise la santé générale et aucune étude n’a testé un partage précis de l’assiette pour la prise de muscle. Le 40 % féculents, 30 % protéines, 30 % légumes de cette fiche est donc une adaptation, cohérente avec les besoins en glucides et en protéines ci-dessus, qu’on ajuste avec le temps.</li>
+<li><b>Soja ou protéines animales.</b> Une méta-analyse de 9 essais (Messina et al., 2018, <i>Int J Sport Nutr Exerc Metab</i>) trouve des gains de force et de masse maigre similaires avec le soja et avec les protéines animales (whey, bœuf, lait) lors d’un entraînement de musculation. Une autre méta-analyse (Lim et al., 2021, <i>Nutrients</i>) ne trouve pas de différence sur la masse maigre absolue ni sur la force, avec un léger avantage des protéines animales sur le pourcentage de masse maigre, surtout avant 50 ans. Atteindre la quantité totale de protéines compte plus que leur origine.</li>
+</ul>
+</section>
+<section>
+<h2>8. Exemples de repas simples</h2>
+<p class="s">Quatre repas à budget moyen, faciles à préparer. Chacun apporte environ 20 à 40 g de protéines, la fourchette de l’ISSN par prise, et l’ensemble est réparti sur la journée. Ils sont inspirés d’exemples de menus de diététique sportive (œufs et pain complet, poulet et riz, produits laitiers et fruits à coque, smoothies) comme ceux de Fink et Mikesky, <i>Practical Applications in Sports Nutrition</i> (2023), et de la NASM.</p>
+<div class="meals"><div class="meal "><h3>Petit-déjeuner : porridge banane et amandes</h3><ul><li>80 g de flocons d’avoine</li><li>250 ml de lait demi-écrémé</li><li>1 banane</li><li>20 g d’amandes</li><li>125 g de skyr nature</li></ul><p>Chauffe l’avoine avec le lait 3 minutes, puis ajoute la banane en rondelles, les amandes concassées et le skyr.</p><div class="nut"><span>≈ 715 kcal</span><span>38 g protéines</span><span>93 g glucides</span><span>20 g lipides</span></div><p class="cost">Coût estimé : ≈ 2 €</p></div><div class="meal g"><h3>Déjeuner : poulet, riz et brocoli</h3><ul><li>100 g de blanc de poulet cuit (environ 140 g cru)</li><li>250 g de riz cuit (environ 80 g de riz sec)</li><li>200 g de brocoli, frais ou surgelé</li><li>1 cuillère à soupe d’huile d’olive, épices</li></ul><p>Fais cuire le riz, saisis le poulet à la poêle, cuis le brocoli à la vapeur 8 minutes, puis assaisonne avec l’huile et les épices.</p><div class="nut"><span>≈ 650 kcal</span><span>43 g protéines</span><span>84 g glucides</span><span>15 g lipides</span></div><p class="cost">Coût estimé : ≈ 2,40 €</p></div><div class="meal l"><h3>Collation après l’entraînement : smoothie banane et soja</h3><ul><li>250 ml de lait demi-écrémé</li><li>1 banane</li><li>20 g de protéines de soja (isolat en poudre)</li><li>20 g de flocons d’avoine</li></ul><p>Mixe tous les ingrédients 30 secondes et bois-le dans l’heure qui suit la séance.</p><div class="nut"><span>≈ 370 kcal</span><span>29 g protéines</span><span>51 g glucides</span><span>7 g lipides</span></div><p class="cost">Coût estimé : ≈ 1,40 €</p></div><div class="meal "><h3>Dîner : bol de lentilles, tofu et riz</h3><ul><li>200 g de lentilles cuites (en conserve, égouttées)</li><li>100 g de tofu ferme</li><li>200 g de riz cuit</li><li>150 g de courgettes ou de tomates</li><li>1 cuillère à soupe d’huile d’olive, cumin ou paprika</li></ul><p>Poêle le tofu en cubes avec les légumes et les épices, puis dispose le tout sur le riz et les lentilles réchauffées.</p><div class="nut"><span>≈ 735 kcal</span><span>38 g protéines</span><span>103 g glucides</span><span>19 g lipides</span></div><p class="cost">Coût estimé : ≈ 2 €. Lentilles et riz se complètent pour apporter tous les acides aminés.</p></div></div>
+<div class="nut" style="margin-top:16px"><span>Journée type : ≈ 2 470 kcal</span><span>148 g protéines</span><span>331 g glucides</span><span>61 g lipides</span><span>≈ 8 € par jour</span></div>
+<ul class="tips" style="margin-top:14px">
+<li>Cet exemple convient à environ 75 à 80 kg (autour de 2 g de protéines par kg). Compare-le à tes besoins de la section 1 et ajuste les portions : ajoute une collation ou des féculents si tu es en dessous de ton objectif calorique.</li>
+<li>Après l’effort, l’ACSM recommande 1,0 à 1,5 g de glucides par kg dans la première demi-heure. Pour 70 kg, cela fait 70 à 105 g : le smoothie en apporte la moitié, le repas suivant complète.</li>
+<li>Le soir, un skyr ou un fromage blanc (200 g de skyr apportent environ 22 g de protéines) aide à répartir les protéines. L’ISSN cite 30 à 40 g de caséine avant le sommeil.</li>
+<li>Variantes : remplace le poulet par du thon ou 3 œufs, et la poudre de soja par 150 g de skyr.</li>
+</ul>
+<p class="note">Les valeurs nutritionnelles sont calculées avec les moyennes du tableau de la section 2 et varient selon les marques et la cuisson. Les coûts sont des estimations à partir de prix moyens de supermarché en France et changent selon la saison et les promotions.</p>
+</section>
+<div class="ribbon" style="transform:rotate(1.4deg);margin-top:44px" aria-hidden="true">Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - Nutrition - Améliorez vos performances - Forme physique - </div>
+</main>
+<script>
+var F=[["Animal"],
+["Thon au naturel",24,110,"a"],["Blanc de poulet cuit",31,165,"a"],["Skyr nature",11,63,"a"],["Bœuf haché 5 % cuit",27,180,"a"],["Saumon cuit",22,205,"a"],["Œuf entier",13,145,"a"],["Lait demi-écrémé",3.3,47,"a"],
+["Végétal"],
+["Isolat de protéines de soja (poudre)",85,360,"v"],["Protéines de soja texturées (sèches)",52,330,"v"],["Tofu ferme",13,125,"v"],["Tempeh",19,190,"v"],["Lentilles cuites",9,116,"v"],["Haricots rouges cuits",8.7,127,"v"],["Pois chiches cuits",9,165,"v"],["Amandes",21,580,"v"],["Flocons d’avoine",13,370,"v"],["Quinoa cuit",4.4,120,"v"]];
+var t=document.getElementById("foods"),h='<tr><th>Aliment</th><th class="n">Prot. g</th><th class="n">kcal</th><th class="n">Indice</th><th style="width:22%"></th><th>Mangé (g)</th></tr>',i=0;
+F.forEach(function(f){if(f.length==1){h+='<tr class="grp"><td colspan="6">'+(f[0]=="Animal"?"Protéines animales":"Protéines végétales")+'</td></tr>';return}
+var ix=f[1]/f[2]*100;h+='<tr class="'+f[3]+'"><td>'+f[0]+'</td><td class="n">'+f[1]+'</td><td class="n">'+f[2]+'</td><td class="n"><b>'+ix.toFixed(1)+'</b></td><td><div class="bar" style="width:'+Math.min(ix/22*100,100)+'%"></div></td><td><input type="number" inputmode="numeric" min="0" step="10" data-i="'+(i++)+'" aria-label="Grammes de '+f[0]+'"></td></tr>'});
+h+='<tr class="tot"><td>Total de ma journée</td><td class="n" id="tp">0</td><td class="n" id="tk">0</td><td colspan="3"></td></tr>';t.innerHTML=h;
+var L=F.filter(function(f){return f.length>1});
+function sum(){var p=0,k=0;t.querySelectorAll("input").forEach(function(e){var g=+e.value||0,f=L[+e.dataset.i];p+=f[1]*g/100;k+=f[2]*g/100});document.getElementById("tp").textContent=Math.round(p)+" g";document.getElementById("tk").textContent=Math.round(k)}
+t.addEventListener("input",sum);
+function $(id){return document.getElementById(id)}
+function calc(){var w=+$("w").value,hh=+$("h").value,a=+$("age").value;if(!(w>0&&hh>0&&a>0))return;
+var b=10*w+6.25*hh-5*a+($("sex").value=="m"?5:-161),td=b*(+$("act").value),tg=td+(+$("goal").value),p=1.8*w,f=0.25*tg/9,c=(tg-p*4-f*9)/4;
+$("bmr").textContent=Math.round(b)+"\u00a0kcal";$("tdee").textContent=Math.round(td)+"\u00a0kcal";$("target").textContent=Math.round(tg)+"\u00a0kcal";$("prot").textContent=Math.round(p)+"\u00a0g";$("fat").textContent=Math.round(f)+"\u00a0g";$("carb").textContent=Math.round(c)+"\u00a0g"}
+document.querySelectorAll("#sex,#age,#w,#h,#act,#goal").forEach(function(e){e.addEventListener("input",calc)});calc();
+</script>
+</body>
+</html>
